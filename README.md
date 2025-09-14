@@ -1,33 +1,37 @@
-# MANTHAN 2025 — React + Vite + Tailwind (Vercel + Google Forms)
+# DISHA – The Guidance | MANTHAN 2025
 
-A modern, fast, and mobile‑first website for your annual tech fest. Registrations are handled via Google Forms.
+This is the official website for **DISHA – The Guidance**, featuring **MANTHAN 2025**, the annual tech fest of **College of Engineering Roorkee (COER)**.  
+The platform showcases details about the fest, events, and provides a **seamless registration system** for participants.
 
-## ✨ Features
-- Hero with countdown to Oct 4, 2025
-- About, Events, Schedule, Sponsors, Committee, Contact
-- Glassmorphism + gradient accents
-- Smooth scrolling
-- Fully responsive (Tailwind)
+---
 
-## 🚀 Quick Start
-```bash
-npm install
-npm run dev
-# open http://localhost:5173
-```
+## 🎉 About MANTHAN 2025
+MANTHAN is one of the most awaited annual tech fests organized at COER, bringing together innovators, creators, and performers from across the nation.  
+This website is designed to highlight the grandeur of the fest and to make the **registration process easier and user-friendly**.
 
-## 📝 Setup
-1. Edit `src/data/config.js` — put your Google Form links and contact info.
-2. Update `src/data/events.js`, `src/data/schedule.js`, `src/data/sponsors.js`, `src/data/team.js`.
-3. Replace logos in `/public` if you have sponsor assets.
-4. Customize texts in components as needed.
+---
 
-## 🌐 Deploy to Vercel (Free)
-1. Push this folder to a GitHub repo.
-2. Go to https://vercel.com → New Project → Import your repo.
-3. Framework Preset: **Vite**. Build command: `npm run build`. Output dir: `dist`.
-4. Add domain (optional): Settings → Domains → add `manthan2025.com` and `www.manthan2025.com`.
-5. Update DNS at your domain provider (CNAME `www` → `cname.vercel-dns.com`).
+## 🚀 Key Features
+- Responsive and interactive website design  
+- User-friendly event registration portal  
+- Dedicated sections for each event  
+- Modern UI/UX built for smooth navigation  
 
-## 📄 License
-Free for your fest use.
+---
+
+## 🏆 Major Events
+The fest includes a wide range of technical, cultural, and competitive events:
+
+- 💡 **National Hackathon** – Solve real-world problems with innovation  
+- 🚀 **Strategem** – Startup pitch and entrepreneurial showcase  
+- ⚡ **Gigabit** – Competitive coding and programming challenges  
+- 🔬 **Prayog** – Project & prototype exhibition  
+- 🎭 **AnimateX** – Animation & creative design competition  
+- 🎤 **Star Night** – Cultural extravaganza and live performances  
+- ⚔️ **Kurukshetra** – Gaming & esports battles  
+
+---
+
+## 🛠️ Tech Stack
+- **Frontend:** HTML, CSS, JavaScript, React.js, Tailwind CSS  
+- **Version Control:** Git & GitHub  
